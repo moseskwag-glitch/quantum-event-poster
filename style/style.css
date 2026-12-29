@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -6,6 +8,11 @@
 body {
   background-color: #bf9cf0;
   height: 100vh;
+  font-family: sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "GRAD" 0;
 }
 .quantum-card {
   background-color: #f0edf4;
