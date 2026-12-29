@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #bf9cf0;
+  height: 100vh;
+}
+.quantum-card {
+  background-color: #f0edf4;
+  box-shadow: 0 5px 10px #6a33cc;
+  width: 100%;
+  max-width: 600px;
+  /* height: 450px; */
+  margin: 0 auto;
+  margin-top: 100px;
+  padding-top: 10px;
+}
+.header {
+  padding: 3px;
+  background-color: black;
+  color: white;
+  width: 330px;
+  margin: 0 auto;
+  border-radius: 50px;
+}
+.header span {
+  color: #03cefb;
+  border-radius: 50px;
+  width: 10px;
+}
+.presents {
+  color: gray;
+  padding-top: 5px;
+  padding-left: 200px;
+  margin-bottom: 5px;
+  margin-left: 40px;
+}
+.happen {
+  margin-left: 25px;
+  /* margin-right: 50px; */
+  /* padding-right: 20px; */
+  width: 550px;
+  padding-left: 100px;
+  border-radius: 5px;
+  font-size: 50px;
+  /* background-color: #662fc9; */
+  color: white;
+  background: linear-gradient(to bottom, #5b16c5 0%, #7b3dd5 45%, #b99ae9 100%);
+}
+.happen span {
+  padding-left: 60px;
+}
+h4 {
+  color: white;
+  margin: 0 auto;
+  border-radius: 30px;
+  width: 250px;
+  margin-top: 20px;
+  background-color: #662fc9;
+  padding-top: 8px;
+  padding-bottom: 15px;
+  padding-left: 50px;
+}
+
+h1 {
+  padding-bottom: 30px;
+  padding-left: 100px;
+  font-weight: 800px;
+  color: #662fc9;
+}
+h1 strong {
+  padding-left: 150px;
+  color: black;
+}
+.recap {
+  padding-left: 80px;
+}
+.recap span {
+  padding-left: 200px;
+}
+
+.date {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer {
+  background-color: #642cca;
+  padding-bottom: 40px;
+}
